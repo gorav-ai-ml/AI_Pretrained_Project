@@ -1,0 +1,14 @@
+
+
+google-genai
+python-dotenv
+SpeechRecognition
+pyttsx3
+PyAudio
+PyPDF2
+opencv-python
+Pillow
+requests
+psutil
+pyautogui
+python-telegram-bot
